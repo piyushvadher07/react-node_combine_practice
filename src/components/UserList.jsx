@@ -35,7 +35,6 @@ const UserList = () => {
   };
 
   const handleEdit = (user) => {
-    console.log("user", user);
     setEditId(user.id);
     setFormData({
       name: user.name,

@@ -10,7 +10,6 @@ export const UserProvider = ({ children }) => {
     try {
       const res = await axios.get("http://localhost:5000/users");
       setUsers(res.data);
-      console.log("res.data", res.data);
     } catch (error) {
       console.error("Error fetching users:", error);
     }
