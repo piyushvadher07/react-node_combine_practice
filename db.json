@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Rahul Patel",
+      "email": "rahul.patel@example.com",
+      "age": 25
+    },
+    {
+      "name": "Piyush D Vadher",
+      "email": "piyush.vadher78@example.com",
+      "age": "32",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "name": "Jaya Purohit",
+      "email": "jaya.purohit@example.com",
+      "age": 24
+    },
+    {
+      "id": "4",
+      "name": "Karan Shah",
+      "email": "karan.shah@example.com",
+      "age": 29
+    }
+  ]
+}
